@@ -2,7 +2,7 @@
 
 This project will be based off of [Goodreads](http://www.goodreads.com/).
 
-GGs, a [Goodreads](http://www.goodreads.com/) clone, is a social media application that allows users to share reviews and articles about games. These articles can be viewed, liked, and commented on by other users.
+GGs, a [Goodreads](http://www.goodreads.com/) clone, is a website for users to share videogame-themed reviews and articles, engage in light discussions, and tell other people why their opinion is wrong.
 
 ## [Feature List](https://github.com/PotatoAim11518/GGs-Full-Stack/wiki/MVP-Feature-List)
 List of features need for the MVP (Minimum Viable Product).
