@@ -23,6 +23,7 @@ GGs, a Goodreads clone, is a website for users to share videogame-themed reviews
 
 ## Game Library (personal)
 * Links to games played, are playing, and want to play
+* A drop-down on the game page that adds this to the player's personal lists
 * Each of these render a table that lists the relevant information on each game included in each of these categories
 * Logged out users are redirected to the login page
 
@@ -34,10 +35,10 @@ GGs, a Goodreads clone, is a website for users to share videogame-themed reviews
 * Submitting the review adds it to the Reviews for that game and redirects them to that game page
 * Logged out users will be redirected to the login page if they try to write a review
 
-## Game Status
-* Have played, are playing, and want to play.
-* Drop-down on the game page that adds this to the player's personal lists
-* Logged out users will be redirected to the login page if they try to select one of the above
+## Search
+* Allows players to search for games by string, genre, platform, publisher
+* Redirect the user to a results page if the result is valid, otherwise show a "Games not found" message
+* Should work for both logged in and logged out users
 
 ## Hosting on Heroku
 * Host the app on Heroku
