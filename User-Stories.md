@@ -32,15 +32,56 @@
 ### Log out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to the home page.
       * So that I can easily log out to keep my information secure.
 
 ## GGs (GoodGames)
 
-### Viewing Games
-
+### Search
+* As a logged in *or* logged out user, I want to be able to search for a specific game by name.
+  * When I am on any page:
+    * I can type a string into the search field
+      * So that I can be redirected to a page with the corresponding game if it is found.
+      * or to a "Game not found" page if the game is not found.
+### Viewing Individual Games
+<!-- Summary -->
+* As a logged in *or* logged out user I want to be able to view the information for a specific game.
+  * When I am on the `/games/:id` page:
+    * I can view the game's information
+      * So that I can learn about the game<!-- Do this... -->
+    * I can view the game's reviews
+      * So that I can get an idea of the quality of the game.
+  <!-- So I can.. -->
 ### Viewing Personal Library
-
+* As a logged in user, I want to be able to view my lists of games that I've added and have the ability to remove them from those lists.
+  * When I'm on the `/my-games` page:
+    * I can see all the games in all of my lists
+      * So that I can navigate to any of them easily
+    * I can click on one of my lists
+      * So that I can view all of the games that fall under that category.
+    * I can click on a "delete" button to toggle selection of any of the games currently being displayed.
+      * So that I can select and remove it from its respective list.
+    * I can click on any game in my lists
+      * So that I can be taken to that game's page (`/games/:id`).
 ### Reviewing A Game
+* As a logged out user I can view user reviews on each game's page, but be redirected to the login if I try to write a review.
+  * When I'm on any `/games/:id` page:
+    * I can view other user's reviews.
+      * So I can see why their opinion is wrong
+    * I can click on a button to write a review
+      * So that I can try to write a review but be redirected to log in.
+
+* As a logged in user I can view user reviews on each game's page, as well as write a review and leave a rating.
+  * When I'm on any `/games/:id` page:
+    * I can view other user's reviews
+      * So I can see why their opinion is wrong
+    * I can click on a button to write a review
+      * So that I can leave a written review and a rating.
+    * I can click on a button to delete my review
+      * So that I can hide the evidence.
 
 ### Modifying Game Status
+* As a logged in user viewing an individual game's page, I want to be able to modify a game's status (want to play, playing, played) by adding it to my personal library with a drop-down menu.
+  * When I'm on the `/my-games` or `/games/:id` pages:
+    * I can click a drop-down button.
+      * So I can add the game to the want to play, playing, or played lists.
