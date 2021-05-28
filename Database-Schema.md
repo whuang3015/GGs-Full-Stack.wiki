@@ -37,7 +37,7 @@
 | description   | text      | not null              |
 | genreId       | integer   | foreign key           |
 | publisherId   | integer   | foreign key           |
-| platformId    | integer   | foreign key           |
+| platforms     | text      | not null              |
 | releaseDate   | date      | not null              |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
@@ -74,14 +74,5 @@
 |---------------|-------------|-----------------------|
 | id            | integer     | not null, primary key |
 | publisherName | string      | not null, unique      |
-| created_at    | datetime    | not null              |
-| updated-at    | datetime    | not null              |
-
-## `platforms`
-
-| column name   | data type   | details               |
-|---------------|-------------|-----------------------|
-| id            | integer     | not null, primary key |
-| platformName  | string      | not null, unique      |
 | created_at    | datetime    | not null              |
 | updated-at    | datetime    | not null              |
