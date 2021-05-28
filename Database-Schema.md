@@ -1,5 +1,7 @@
 # **Database Schema**
 
+![Database schema diagram](https://github.com/PotatoAim11518/GGs-Full-Stack/blob/main/wiki-pages/GGs%20Database%20Schema.png)
+
 ## `users`
 
 | column name | data type | details                   |
