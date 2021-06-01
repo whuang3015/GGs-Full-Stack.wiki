@@ -2,13 +2,13 @@
 ## `/login`
 ### Log in page
 This page displays a log in form
-* `GET /login`
-* `POST /login`
+* `GET /users/login`
+* `POST /users/login`
 ## `/signup`
 This page displays a signup form.
 ### Sign up page
-* `GET /signup`
-* `POST /signup`
+* `GET /users/signup`
+* `POST /users/signup`
 ## `/`
 This page displays the top three trending games, as well as a navigation bar with login/signup or logout buttons. The navigation bar has a browse button (groups games into categories i.e. publishers, genres, platforms), a search bar, a My-Games button,below the top three trending games is a div of a assortment of genres and a Logo/Home button.
 * `GET /`
