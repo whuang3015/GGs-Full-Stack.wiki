@@ -23,6 +23,9 @@
 | gameId      | integer   | not null, unique, foreign key |
 | reviewId    | integer   | foreign key                   |
 | userId      | integer   | not null, foreign key         |
+| playing     | boolean   |                               |
+| played      | boolean   |                               |
+| wantToPlay  | boolean   |                               |
 | created_at  | datetime  | not null                      |
 | updated-at  | datetime  | not null                      |
 
