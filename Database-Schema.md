@@ -29,7 +29,6 @@
 | updated-at  | datetime  | not null                      |
 
 * `gameId` references `games` table
-* `reviewId` references `reviews` table
 * `userId` references `users` table
 
 ## `games`
