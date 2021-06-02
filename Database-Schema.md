@@ -1,6 +1,6 @@
 # **Database Schema**
 
-![Database schema diagram](https://github.com/PotatoAim11518/GGs-Full-Stack/blob/main/wiki-pages/GGs%20Database%20Schema.png)
+![Database schema diagram](https://raw.githubusercontent.com/PotatoAim11518/GGs-Full-Stack/main/wiki-pages/GGs%20Database%20Schema%20Updated.png)
 
 ## `users`
 
