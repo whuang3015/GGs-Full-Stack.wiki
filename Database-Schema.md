@@ -21,7 +21,6 @@
 |-------------|-----------|-------------------------------|
 | id          | integer   | not null, primary key         |
 | gameId      | integer   | not null, unique, foreign key |
-| reviewId    | integer   | foreign key                   |
 | userId      | integer   | not null, foreign key         |
 | playing     | boolean   |                               |
 | played      | boolean   |                               |
@@ -58,12 +57,14 @@
 |---------------|-------------|-----------------------|
 | id            | integer     | not null, primary key |
 | userId        | integer     | not null, foreign key |
+| gameId        | integer     | foreign key           |
 | content       | text        | not null              |
 | rating        | number(2,1) | default: null         |
 | created_at    | datetime    | not null              |
 | updated-at    | datetime    | not null              |
 
 * `userId` references `users` table
+* `gameId` references `games` table
 
 ## `genres`
 
