@@ -41,7 +41,7 @@ GGs, a Goodreads clone, is a website for users to share videogame-themed reviews
 * Should work for both logged in and logged out users
 
 # Navigation
-
+*The search bar feature will help users navigate through the app as well as dropdown menus that categorize games by genres and publishers
 
 ## Hosting on Heroku
 * Host the app on Heroku
