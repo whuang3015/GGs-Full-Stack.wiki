@@ -22,8 +22,9 @@ This page displays a collection of games that the user has added to their librar
 ## `/games/:id`
 This page displays a games cover art, description, release date, rating, genre, platform, and publisher. This page also displays reviews for the game that can be created and deleted by the user. The user can add the game to their library through a drop down menu.
 * `GET /games/:id`
+* `GET /games/:id/reviews`
 * `POST /games/:id/reviews`
-* `DELETE /games/:id/reviews`
+* `DELETE /games/:id/reviews/:reviewId`
 * `POST /games/:id`
 * `POST /my-games`
 ## `/genre/:id`
