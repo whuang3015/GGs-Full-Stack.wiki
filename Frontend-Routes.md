@@ -27,11 +27,11 @@ This page displays a games cover art, description, release date, rating, genre, 
 * `DELETE /games/:id/reviews/:reviewId`
 * `POST /games/:id`
 * `POST /my-games`
-## `/genre/:id`
+## `/genres/:id`
 This page displays a section of games that corresponds with an individual Genre. If I click on a game it will redirect me to that games page.
 * `GET /genres/:id`
 * `GET /games/:id`
-## `/publisher/:id`
+## `/publishers/:id`
 This page displays a section of games that corresponds with an individual Publisher. If I click on a game it will redirect me to that games page.
 * `GET /publishers/:id`
 * `GET /games/:id`
